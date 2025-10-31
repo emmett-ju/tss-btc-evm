@@ -8,7 +8,8 @@
     "prebuild": "node esbuild.js",
     "pkp": "tsx src/index create-pkp",
     "create": "tsx src/index create-wallet",
-    "txn": "tsx src/index create-sign-txn"
+    "txn": "tsx src/index create-sign-txn",
+    "address": "tsx src/generate-address.ts"
   },
   "keywords": [],
   "author": "",

@@ -472,6 +472,7 @@ WK_PUBLIC_KEY=0x...
 
 ### 执行步骤
 
+
 #### 1. 创建 PKP
 ```bash
 cd taproot-wrapped-keys
@@ -490,11 +491,11 @@ npm run create
 #### 3. 为 Taproot 地址充值
 ```bash
 # 获取 Taproot 地址
-node -e "
-const { generateBtcAddressP2PKH } = require('./dist/index.js');
-console.log(generateBtcAddressP2PKH('YOUR_WK_PUBLIC_KEY'));
-"
-
+# node -e "
+# const { generateBtcAddressP2PKH } = require('./dist/index.js');
+# console.log(generateBtcAddressP2PKH('YOUR_WK_PUBLIC_KEY'));
+# "
+npm run address YOUR_WK_PUBLIC_KEY p2tr testnet
 # 使用测试网水龙头充值
 # https://coinfaucet.eu/en/btc-testnet/
 ```
